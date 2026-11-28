@@ -1,0 +1,536 @@
+// --- Translations (English / Khmer) ---
+export const TRANSLATIONS = {
+  en: {
+    brandName: "Discover Cambodia",
+    brandSub: "រុករកកម្ពុជា",
+    explore: "Explore",
+    savedPlaces: "Trip Planner",
+    ownerPortal: "List Your Place",
+    adminPanel: "Admin Panel",
+    heroBadge: "Kingdom of Wonder • Official Guide",
+    heroTitle: "Find the Soul of Cambodia",
+    heroSubtitle:
+      "Explore ancient temples, hidden islands, specialty coffee roasteries, and vibrant night markets across all provinces.",
+    searchPlaceholder: "Search Angkor Wat, Kep crab, coffee, Siem Reap...",
+    allProvinces: "All Provinces",
+    allCategories: "All Categories",
+    featuredSpots: "Popular & Featured Destinations",
+    resultsFound: "places found",
+    viewDetails: "View Details",
+    openNow: "Open Now",
+    closed: "Closed",
+    reviews: "reviews",
+    description: "About This Place",
+    highlights: "Amenities & Highlights",
+    contactLocation: "Contact & Location",
+    openInMaps: "Open in Google Maps",
+    writeReview: "Rate & Write a Review",
+    yourName: "Your Name",
+    yourComment: "Share your experience, tips, or favorite dish...",
+    submitReview: "Post Review",
+    visitorReviews: "Visitor Reviews",
+    noSavedTitle: "Your Trip Planner is Empty",
+    noSavedSub:
+      "Tap the heart icon on any destination to save it for your Cambodia itinerary.",
+    ownerDashboardTitle: "Business & Place Owner Portal",
+    ownerDashboardSub:
+      "Promote your cafe, hotel, tour, or local shop to thousands of travelers and locals.",
+    subscriptionPlans: "Subscription Tiers",
+    submitNewPlace: "Submit a New Place",
+    mySubmissions: "My Listed Places & Performance",
+    adminDashboardTitle: "Platform Administration",
+    adminDashboardSub:
+      "Manage destinations, approve business listings, and moderate community reviews.",
+    approvalQueue: "Approval Queue",
+    allPlacesMgmt: "All Destinations",
+    reviewModeration: "Review Moderation",
+    addPlaceDirect: "+ Add New Place",
+    approve: "Approve & Publish",
+    reject: "Reject",
+    featured: "Featured",
+    pending: "Pending Approval",
+    approved: "Live & Approved",
+    rejected: "Needs Revision",
+    saveChanges: "Save Changes",
+    cancel: "Cancel",
+    delete: "Delete",
+    edit: "Edit",
+    proBadge: "Verified Partner",
+  },
+  km: {
+    brandName: "រុករកកម្ពុជា",
+    brandSub: "Discover Cambodia",
+    explore: "ស្វែងរកទីកន្លែង",
+    savedPlaces: "កន្លែងបានរក្សាទុក",
+    ownerPortal: "ចុះឈ្មោះអាជីវកម្ម",
+    adminPanel: "គ្រប់គ្រងប្រព័ន្ធ",
+    heroBadge: "ព្រះរាជាណាចក្រអច្ឆរិយៈ",
+    heroTitle: "ស្វែងរកទីកន្លែងដ៏ស្រស់ស្អាតនៅកម្ពុជា",
+    heroSubtitle:
+      "រុករកប្រាសាទបុរាណ កោះធម្មជាតិ ហាងកាហ្វេទំនើប និងផ្សាររាត្រីដ៏សម្បូរបែបនៅគ្រប់ខេត្តក្រុង។",
+    searchPlaceholder: "ស្វែងរក អង្គរវត្ត, ក្តាមកែប, កាហ្វេ, សៀមរាប...",
+    allProvinces: "គ្រប់ខេត្ត-ក្រុង",
+    allCategories: "គ្រប់ប្រភេទ",
+    featuredSpots: "ទីកន្លែងពេញនិយម និងណែនាំ",
+    resultsFound: "ទីកន្លែងត្រូវបានរកឃើញ",
+    viewDetails: "មើលព័ត៌មានលម្អិត",
+    openNow: "កំពុងបើក",
+    closed: "បិទទ្វារ",
+    reviews: "មតិយោបល់",
+    description: "អំពីទីកន្លែងនេះ",
+    highlights: "សេវាកម្ម និងលក្ខណៈពិសេស",
+    contactLocation: "ទំនាក់ទំនង និងទីតាំង",
+    openInMaps: "បើកក្នុង Google Maps",
+    writeReview: "ផ្តល់ពិន្ទុ និងបញ្ចេញមតិ",
+    yourName: "ឈ្មោះរបស់អ្នក",
+    yourComment: "ចែករំលែកបទពិសោធន៍របស់អ្នកនៅទីនេះ...",
+    submitReview: "បញ្ជូនមតិយោបល់",
+    visitorReviews: "មតិយោបល់ពីភ្ញៀវ",
+    noSavedTitle: "មិនទាន់មានទីកន្លែងរក្សាទុកទេ",
+    noSavedSub:
+      "ចុចលើរូបបេះដូងដើម្បីរក្សាទុកទីកន្លែងសម្រាប់ដំណើរកម្សាន្តរបស់អ្នក។",
+    ownerDashboardTitle: "ផ្ទាំងគ្រប់គ្រងម្ចាស់អាជីវកម្ម",
+    ownerDashboardSub:
+      "ផ្សព្វផ្សាយហាងកាហ្វេ សណ្ឋាគារ ឬរមណីយដ្ឋានរបស់អ្នកទៅកាន់ភ្ញៀវទេសចរ។",
+    subscriptionPlans: "កញ្ចប់សេវាកម្មប្រចាំខែ",
+    submitNewPlace: "បញ្ចូលទីកន្លែងថ្មី",
+    mySubmissions: "ទីកន្លែងដែលបានដាក់ស្នើ",
+    adminDashboardTitle: "ផ្ទាំងគ្រប់គ្រងរបស់ Admin",
+    adminDashboardSub:
+      "គ្រប់គ្រងទីកន្លែង អនុម័តការស្នើសុំ និងត្រួតពិនិត្យមតិយោបល់។",
+    approvalQueue: "រង់ចាំការអនុម័ត",
+    allPlacesMgmt: "ទីកន្លែងទាំងអស់",
+    reviewModeration: "គ្រប់គ្រងមតិយោបល់",
+    addPlaceDirect: "+ បន្ថែមទីកន្លែងថ្មី",
+    approve: "អនុម័ត និងផ្សព្វផ្សាយ",
+    reject: "បដិសេធ",
+    featured: "ពិសេស",
+    pending: "រង់ចាំពិនិត្យ",
+    approved: "បានអនុម័ត",
+    rejected: "ត្រូវកែសម្រួល",
+    saveChanges: "រក្សាទុក",
+    cancel: "បោះបង់",
+    delete: "លុប",
+    edit: "កែប្រែ",
+    proBadge: "ដៃគូផ្លូវការ",
+  },
+};
+
+export const PROVINCES = [
+  "Phnom Penh",
+  "Siem Reap",
+  "Sihanoukville",
+  "Kampot",
+  "Battambang",
+  "Kep",
+  "Mondulkiri",
+];
+
+export const CATEGORIES = [
+  { id: "Temples & Heritage", label: "Temples & Heritage", icon: "🏛️" },
+  { id: "Cafes & Dining", label: "Cafes & Dining", icon: "☕" },
+  { id: "Nature & Islands", label: "Nature & Islands", icon: "🏝️" },
+  { id: "Nightlife & Markets", label: "Nightlife & Markets", icon: "🏮" },
+  { id: "Hotels & Resorts", label: "Hotels & Resorts", icon: "🏨" },
+  { id: "Museums & Culture", label: "Museums & Culture", icon: "🎭" },
+];
+
+// --- 8 Authentic Cambodian Destinations ---
+export const INITIAL_PLACES = [
+  {
+    id: "place-angkor-wat",
+    name: "Angkor Wat Archaeological Park",
+    khmerName: "ប្រាសាទអង្គរវត្ត",
+    province: "Siem Reap",
+    category: "Temples & Heritage",
+    priceTier: "$$",
+    isOpen: true,
+    hours: "05:00 AM – 05:30 PM",
+    featured: true,
+    isProPartner: true,
+    status: "approved",
+    ownerId: "system",
+    views: 14820,
+    mapClicks: 4310,
+    description:
+      "The crown jewel of Khmer architecture and the largest religious monument in the world. Built in the 12th century by King Suryavarman II, Angkor Wat features intricate bas-reliefs, iconic lotus-bud towers, and breathtaking sunrise reflections over the ancient moat.",
+    amenities: [
+      "Sunrise Access",
+      "Guided Tours",
+      "Wheelchair Paths",
+      "Restrooms",
+      "Local Dining Nearby",
+      "Photography Spot",
+    ],
+    contact: {
+      phone: "+855 63 963 409",
+      website: "https://www.angkorenterprise.gov.kh",
+      address: "Krong Siem Reap, Siem Reap Province, Cambodia",
+      googleMapsUrl:
+        "https://www.google.com/maps/search/?api=1&query=Angkor+Wat+Siem+Reap+Cambodia",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1540611025311-01df3cef54b5?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600240644455-3edc55c375fe?auto=format&fit=crop&w=1200&q=80",
+    ],
+    reviews: [
+      {
+        id: "r1",
+        author: "Sophea Chan",
+        rating: 5,
+        date: "2026-11-12",
+        comment:
+          "Arrived at 5:15 AM for sunrise—truly unforgettable! Bring plenty of water and breathable clothing.",
+      },
+      {
+        id: "r2",
+        author: "Marcus Vance",
+        rating: 5,
+        date: "2026-10-28",
+        comment:
+          "Hire a licensed local guide at the entrance; the stories carved into the galleries bring history alive.",
+      },
+    ],
+  },
+  {
+    id: "place-brown-roastery",
+    name: "BROWN Coffee Roastery (BKK1)",
+    khmerName: "ប្រោន កាហ្វេ រ៉ូស្ទើរី",
+    province: "Phnom Penh",
+    category: "Cafes & Dining",
+    priceTier: "$$",
+    isOpen: true,
+    hours: "06:30 AM – 09:00 PM",
+    featured: true,
+    isProPartner: true,
+    status: "approved",
+    ownerId: "demo-owner",
+    views: 8420,
+    mapClicks: 2890,
+    description:
+      "Cambodia’s premier specialty coffee roastery blending contemporary Khmer architectural design with freshly roasted single-origin beans, artisanal pastries, and hearty fusion brunch dishes in the heart of Boeung Keng Kang 1.",
+    amenities: [
+      "High-Speed Wi-Fi",
+      "Power Outlets",
+      "Air Conditioned",
+      "Specialty Roast",
+      "Vegan Options",
+      "Motorbike & Car Parking",
+    ],
+    contact: {
+      phone: "+855 23 215 215",
+      website: "https://www.browncoffee.com.kh",
+      address: "Street 57 corner Street 294, BKK1, Phnom Penh",
+      googleMapsUrl:
+        "https://www.google.com/maps/search/?api=1&query=BROWN+Coffee+Roastery+BKK1+Phnom+Penh",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80",
+    ],
+    reviews: [
+      {
+        id: "r3",
+        author: "Dara Lim",
+        rating: 5,
+        date: "2026-11-20",
+        comment:
+          "Best iced palm sugar latte in Phnom Penh! Great natural lighting and quiet upstairs workspace.",
+      },
+      {
+        id: "r4",
+        author: "Elena Rostova",
+        rating: 4,
+        date: "2026-11-05",
+        comment:
+          "Amazing croissants and friendly baristas. Gets busy around noon on weekends.",
+      },
+    ],
+  },
+  {
+    id: "place-koh-rong-samloem",
+    name: "Saracen Bay, Koh Rong Samloem",
+    khmerName: "ឆ្នេរសារ៉ាសេន កោះរ៉ុងសន្លឹម",
+    province: "Sihanoukville",
+    category: "Nature & Islands",
+    priceTier: "$$$",
+    isOpen: true,
+    hours: "Open 24 Hours (Ferries 8AM–4PM)",
+    featured: true,
+    isProPartner: true,
+    status: "approved",
+    ownerId: "system",
+    views: 11240,
+    mapClicks: 3640,
+    description:
+      "A crescent-shaped paradise of powdery white silica sand and crystal-clear turquoise waters. Ideal for tranquil beachfront bungalows, bioluminescent plankton night swims, snorkeling, and jungle treks to Lazy Beach.",
+    amenities: [
+      "White Sand Beach",
+      "Snorkeling & Kayaks",
+      "Beachfront Bungalows",
+      "Bioluminescent Plankton",
+      "Family Friendly",
+    ],
+    contact: {
+      phone: "+855 12 889 432",
+      website: "https://www.tourismcambodia.com",
+      address: "Saracen Bay, Koh Rong Sanloem, Preah Sihanouk",
+      googleMapsUrl:
+        "https://www.google.com/maps/search/?api=1&query=Saracen+Bay+Koh+Rong+Samloem+Cambodia",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80",
+    ],
+    reviews: [
+      {
+        id: "r5",
+        author: "Liam O’Connor",
+        rating: 5,
+        date: "2026-11-18",
+        comment:
+          "Pure serenity. Water is calm like a swimming pool and the sunset walk to Lazy Beach is a must.",
+      },
+    ],
+  },
+  {
+    id: "place-kampot-pepper",
+    name: "La Plantation Kampot Pepper Farm",
+    khmerName: "ចម្ការម្រេចកំពត ឡាផ្លេនថេសិន",
+    province: "Kampot",
+    category: "Nature & Islands",
+    priceTier: "$",
+    isOpen: true,
+    hours: "09:00 AM – 06:00 PM",
+    featured: true,
+    isProPartner: false,
+    status: "approved",
+    ownerId: "demo-owner",
+    views: 6910,
+    mapClicks: 2450,
+    description:
+      "Nestled in the scenic foothills near Secret Lake, this sustainable organic farm offers free guided tours and pepper tastings of world-famous Geographical Indication (GI) Kampot Pepper alongside traditional Khmer farm-to-table dining.",
+    amenities: [
+      "Free Guided Tours",
+      "Pepper Tasting",
+      "Farm-to-Table Restaurant",
+      "Organic Shop",
+      "Scenic Mountain Views",
+    ],
+    contact: {
+      phone: "+855 17 704 203",
+      website: "https://www.laplantation.com",
+      address: "Bosjheng Village, Kon Sat, Kampot Province",
+      googleMapsUrl:
+        "https://www.google.com/maps/search/?api=1&query=La+Plantation+Kampot+Pepper+Farm",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80",
+    ],
+    reviews: [
+      {
+        id: "r6",
+        author: "Bopha Meas",
+        rating: 5,
+        date: "2026-11-02",
+        comment:
+          "Educational, peaceful, and the fresh green peppercorn beef lok lak at their restaurant is 10/10!",
+      },
+    ],
+  },
+  {
+    id: "place-bamboo-train",
+    name: "Battambang Bamboo Train (Norry)",
+    khmerName: "ឡូរីបាត់ដំបង",
+    province: "Battambang",
+    category: "Museums & Culture",
+    priceTier: "$",
+    isOpen: true,
+    hours: "07:30 AM – 06:00 PM",
+    featured: false,
+    isProPartner: false,
+    status: "approved",
+    ownerId: "system",
+    views: 5340,
+    mapClicks: 1820,
+    description:
+      "Experience an exhilarating open-air ride on an ingenious bamboo platform powered by a small motor, skimming across scenic rice paddies, rural villages, and lush countryside in Cambodia’s rice bowl province.",
+    amenities: [
+      "Local Experience",
+      "Scenic Countryside",
+      "Family Friendly",
+      "Souvenir Stalls",
+      "Easy Parking",
+    ],
+    contact: {
+      phone: "+855 53 952 110",
+      website: "https://www.tourismcambodia.org",
+      address: "O Dambang, Sangkae District, Battambang",
+      googleMapsUrl:
+        "https://www.google.com/maps/search/?api=1&query=Battambang+Bamboo+Train+Cambodia",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80",
+    ],
+    reviews: [
+      {
+        id: "r7",
+        author: "Kevin Tran",
+        rating: 4,
+        date: "2026-10-19",
+        comment:
+          "Super fun ride through the fields! Go around 4:30 PM when the golden hour light hits the rice paddies.",
+      },
+    ],
+  },
+  {
+    id: "place-kep-crab-market",
+    name: "Kep Coastal Crab Market (Psar Kdam)",
+    khmerName: "ផ្សារក្តាម ខេត្តកែប",
+    province: "Kep",
+    category: "Cafes & Dining",
+    priceTier: "$$",
+    isOpen: true,
+    hours: "07:00 AM – 08:30 PM",
+    featured: true,
+    isProPartner: true,
+    status: "approved",
+    ownerId: "system",
+    views: 9120,
+    mapClicks: 3120,
+    description:
+      "Watch local fishermen haul bamboo traps directly from the Gulf of Thailand and savor freshly steamed blue swimmer crab stir-fried with fragrant green Kampot peppercorns right by the ocean breeze.",
+    amenities: [
+      "Fresh Seafood",
+      "Oceanfront Dining",
+      "Local Market",
+      "Sunset Views",
+      "Halal Seafood Options",
+    ],
+    contact: {
+      phone: "+855 36 690 112",
+      website: "https://www.visitkep.com",
+      address: "Road 33A, Krong Kaeb, Kep Province",
+      googleMapsUrl:
+        "https://www.google.com/maps/search/?api=1&query=Kep+Crab+Market+Cambodia",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1200&q=80",
+    ],
+    reviews: [
+      {
+        id: "r8",
+        author: "Sreymom Keo",
+        rating: 5,
+        date: "2026-11-24",
+        comment:
+          "Nothing beats fresh crab cooked on the spot with Kampot green pepper! Great prices too.",
+      },
+    ],
+  },
+  {
+    id: "place-royal-palace",
+    name: "Royal Palace & Silver Pagoda",
+    khmerName: "ព្រះបរមរាជវាំង និងវត្តព្រះកែវមរកត",
+    province: "Phnom Penh",
+    category: "Temples & Heritage",
+    priceTier: "$$",
+    isOpen: true,
+    hours: "08:00 AM – 05:00 PM",
+    featured: false,
+    isProPartner: false,
+    status: "approved",
+    ownerId: "system",
+    views: 10450,
+    mapClicks: 3490,
+    description:
+      "The glittering golden spires of Phnom Penh’s iconic riverside landmark. Explore manicured tropical gardens, the Throne Hall, and the Silver Pagoda floored with over 5,000 solid silver tiles and housing the Emerald Buddha.",
+    amenities: [
+      "Royal Architecture",
+      "Audio Guides",
+      "Manicured Gardens",
+      "Riverside Location",
+      "Dress Code Required",
+    ],
+    contact: {
+      phone: "+855 23 211 912",
+      website: "https://www.royalpalace.gov.kh",
+      address: "Samdach Sothearos Blvd (3), Phnom Penh",
+      googleMapsUrl:
+        "https://www.google.com/maps/search/?api=1&query=Royal+Palace+Phnom+Penh+Cambodia",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1563492065599-3520f775eeed?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=1200&q=80",
+    ],
+    reviews: [
+      {
+        id: "r9",
+        author: "Hannah Abbott",
+        rating: 5,
+        date: "2026-11-09",
+        comment:
+          "Stunning craftsmanship and peaceful courtyards. Remember to cover shoulders and knees!",
+      },
+    ],
+  },
+  {
+    id: "place-pub-street",
+    name: "Siem Reap Pub Street & Old Market",
+    khmerName: "ផាប់ស្ទ្រីត និងផ្សារចាស់ សៀមរាប",
+    province: "Siem Reap",
+    category: "Nightlife & Markets",
+    priceTier: "$$",
+    isOpen: true,
+    hours: "04:00 PM – 02:00 AM",
+    featured: false,
+    isProPartner: true,
+    status: "approved",
+    ownerId: "system",
+    views: 9870,
+    mapClicks: 3210,
+    description:
+      "The lively evening heartbeat of Siem Reap! After exploring the temples, unwind under colorful neon lanterns with Khmer Amok dining, live acoustic music, night market artisan crafts, and vibrant street energy.",
+    amenities: [
+      "Live Music",
+      "Khmer & International Food",
+      "Night Market Shopping",
+      "Pedestrian Zone",
+      "Tuk-Tuk Hub",
+    ],
+    contact: {
+      phone: "+855 63 760 444",
+      website: "https://www.siemreap.net",
+      address: "Street 08, Krong Siem Reap, Cambodia",
+      googleMapsUrl:
+        "https://www.google.com/maps/search/?api=1&query=Pub+Street+Siem+Reap+Cambodia",
+    },
+    images: [
+      "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80",
+    ],
+    reviews: [
+      {
+        id: "r10",
+        author: "Vibol Sok",
+        rating: 5,
+        date: "2026-11-22",
+        comment:
+          "Great atmosphere every evening! Lots of local food stalls and rooftop lounges nearby.",
+      },
+    ],
+  },
+];
+
+// --- Helper: Compute Average Rating ---
+export const getAverageRating = (reviews = []) => {
+  if (!reviews.length) return "5.0";
+  const sum = reviews.reduce((acc, r) => acc + Number(r.rating || 5), 0);
+  return (sum / reviews.length).toFixed(1);
+};
